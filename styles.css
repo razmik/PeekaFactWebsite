@@ -1,0 +1,26 @@
+@font-face { font-family: Fredoka; font-weight: 400; src: url(/fonts/Fredoka-Regular.ttf) format("truetype"); font-display: swap; }
+@font-face { font-family: Fredoka; font-weight: 600; src: url(/fonts/Fredoka-SemiBold.ttf) format("truetype"); font-display: swap; }
+:root { --cream: #FFF6E5; --ink: #2B2730; --ink-soft: #5C5663; --orange: #FF8A3D; --animals: #FFB25B; --nature: #7BD389; --sky: #8FD3FF; --sun: #FFD45C; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--cream); color: var(--ink); font: 400 18px/1.55 Fredoka, system-ui, sans-serif; }
+a { color: var(--ink); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+main { max-width: 960px; margin: 0 auto; padding: 32px 20px 64px; }
+header.hero { text-align: center; padding: 24px 0 8px; }
+header.hero img { width: 112px; height: auto; }
+h1 { font-weight: 600; font-size: 56px; line-height: 1.1; margin: 8px 0; }
+h2 { font-weight: 600; font-size: 30px; margin: 48px 0 12px; }
+h3 { font-weight: 600; font-size: 21px; margin: 0 0 6px; }
+.tagline { font-size: 22px; color: var(--ink-soft); max-width: 640px; margin: 0 auto; }
+.badge { display: inline-block; margin-top: 20px; padding: 12px 24px; border: 3px solid var(--ink); border-radius: 999px; background: var(--sun); font-weight: 600; }
+.shots { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; margin-top: 40px; }
+.shots img { width: 200px; height: auto; border: 3px solid var(--ink); border-radius: 28px; background: #fff; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px; }
+.card { background: #fff; border: 3px solid var(--ink); border-radius: 24px; padding: 20px; min-width: 0; }
+.card.animals { background: var(--animals); } .card.nature { background: var(--nature); } .card.sky { background: var(--sky); }
+.card p { margin: 0; }
+.policy { max-width: 680px; margin: 0 auto; }
+.policy section { margin-bottom: 28px; }
+.policy p { margin: 0; }
+.muted { color: var(--ink-soft); }
+@media (max-width: 600px) { h1 { font-size: 40px; } h2 { font-size: 25px; margin-top: 36px; } .tagline { font-size: 19px; } .shots img { width: 150px; } }
+footer { max-width: 960px; margin: 0 auto; padding: 24px 20px 48px; border-top: 2px solid #E4DED4; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; color: var(--ink-soft); font-size: 16px; }
